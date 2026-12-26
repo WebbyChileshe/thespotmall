@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products | The Spot Mall Zambia</title>
+  <meta name="description" content="Wholesale and retail furniture, electronics, appliances, equipment and power solutions. Visit our showroom on Kafue Road, Lusaka.">
+  <link rel="icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@600&amp;family=Red+Hat+Text:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1&amp;icon_names=arrow_downward,arrow_forward,call,chat,chevron_right,corporate_fare,local_shipping,location_on,mail,menu,schedule,sell,storefront,verified&amp;display=block">
+  <link rel="stylesheet" href="css/tokens.css?v=9">
+  <link rel="stylesheet" href="css/styles.css?v=9">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header__row">
+        <a class="logo" href="index.html#home">
+          <img class="logo__img" src="images/logo.png" alt="" width="54" height="57">
+          <span><span class="logo__name">THE SPOT MALL</span><span class="logo__tag">Quality for all</span></span>
+        </a>
+        <nav id="nav" class="nav" aria-label="Main">
+          <a href="index.html#home">Home</a>
+          <button class="nav__categories" type="button" aria-expanded="false" aria-controls="category-panel">Categories <span class="icon" aria-hidden="true">chevron_right</span></button>
+          <div class="menu-categories" data-menu-categories></div>
+          <a href="category.html" aria-current="page">Products</a>
+          <a href="index.html#services">Services</a>
+          <a href="index.html#visit">Visit</a>
+        </nav>
+        <div class="site-header__actions">
+          <a class="btn btn--small btn--black" href="https://wa.me/260969235425?text=Hi%2C%20I%27d%20like%20to%20shop%20at%20The%20Spot%20Mall." target="_blank" rel="noopener">Shop Now</a>
+          <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span class="icon" aria-hidden="true">menu</span></button>
+        </div>
+    </div>
+    <div id="category-panel" class="category-panel" hidden></div>
+  </header>
+
+  <main id="main" class="container listing">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> <span class="icon" aria-hidden="true">chevron_right</span> <span data-crumb>Products</span></nav>
+    <h1 data-title>Products</h1>
+    <p class="muted" data-note></p>
+    <ul class="tabs" data-tabs aria-label="Categories"></ul>
+    <noscript><p>Please turn on JavaScript to see our items, or call +260 971 222 221.</p></noscript>
+    <ul class="categories" data-items></ul>
+    <div class="empty" data-empty hidden></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+        <a class="logo" href="index.html#home">
+          <img class="logo__img" src="images/logo.png" alt="" width="54" height="57">
+          <span><span class="logo__name">THE SPOT MALL</span><span class="logo__tag">Quality for all</span></span>
+        </a>
+          <p>Wholesale and retail furniture, electronics, appliances, equipment and power solutions.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html#categories">Categories</a></li>
+            <li><a href="index.html#products">Products</a></li>
+            <li><a href="index.html#wholesale">Wholesale</a></li>
+            <li><a href="index.html#brands">Brands</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Main Showroom</h3>
+          <ul>
+            <li><span class="icon" aria-hidden="true">location_on</span> Kafue Road, opposite Mike's Car Wash, Lusaka</li>
+            <li><span class="icon" aria-hidden="true">mail</span> <a href="mailto:thespotmallzambia@gmail.com">thespotmallzambia@gmail.com</a></li>
+            <li><span class="icon" aria-hidden="true">schedule</span> Opening hours to be confirmed</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Follow Us</h3>
+          <ul>
+            <li><a href="https://web.facebook.com/profile.php?id=61559770740313">Facebook</a></li>
+            <li><a href="https://www.instagram.com/spotmallzambia">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__base">
+        <span>&copy; <span data-year>2026</span> The Spot Mall Zambia. All rights reserved.</span>
+        <span>Wholesale &amp; Retail</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/catalog.js?v=9"></script>
+  <script src="js/main.js?v=9"></script>
+  <script src="js/category.js?v=9"></script>
+</body>
+</html>
