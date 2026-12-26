@@ -10,4 +10,5 @@ class Handler(SimpleHTTPRequestHandler):
         super().end_headers()
 
 
+ThreadingHTTPServer.request_queue_size = 128  # the default of 5 refuses some of a page's images
 ThreadingHTTPServer(("127.0.0.1", 5178), partial(Handler, directory=Path(__file__).resolve().parent.parent)).serve_forever()
